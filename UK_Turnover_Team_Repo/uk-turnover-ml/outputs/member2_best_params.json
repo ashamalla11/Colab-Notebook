@@ -1,0 +1,22 @@
+{
+  "Ridge Regression": {
+    "alpha": 3
+  },
+  "Support Vector Regression": {
+    "C": 10,
+    "epsilon": 0.5,
+    "gamma": 0.01
+  },
+  "Random Forest": {
+    "max_depth": 8,
+    "max_features": 0.33,
+    "min_samples_leaf": 1
+  },
+  "Gradient Boosting": {
+    "l2_regularization": 1.0,
+    "learning_rate": 0.03,
+    "max_iter": 200,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 10
+  }
+}

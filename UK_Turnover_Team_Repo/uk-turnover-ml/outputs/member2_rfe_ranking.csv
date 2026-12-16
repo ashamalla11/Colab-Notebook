@@ -1,0 +1,52 @@
+feature,rank
+log_total_assets,1
+slog_equity,2
+log_employees,3
+company_age,4
+equity_ratio,5
+log_assets_per_employee,6
+year_end_month,7
+company_type_Public limited company (plc),8
+company_type_Private company limited by guarantee,9
+region_North West,10
+missingindicator_log_assets_per_employee,11
+fiscal_year,12
+region_Unknown,13
+sic_section_infrequent_sklearn,14
+region_London,15
+sic_section_Transport and storage,16
+sic_section_Information and communication,17
+sic_section_Manufacturing,18
+company_type_Private limited company,19
+region_South East,20
+sic_section_Wholesale and retail trade,21
+"sic_section_Professional, scientific and technical",22
+region_West Midlands,23
+sic_section_Real estate activities,24
+register_missing,25
+"sic_section_Arts, entertainment and recreation",26
+region_Yorkshire and the Humber,27
+sic_section_Financial and insurance activities,28
+sic_section_Construction,29
+sic_section_Administrative and support services,30
+sic_section_Unknown,31
+sic_section_Human health and social work,32
+company_type_Unknown,33
+region_East of England,34
+sic_section_Other service activities,35
+missingindicator_log_employees,36
+missingindicator_equity_ratio,37
+region_Scotland,38
+missingindicator_company_age,39
+region_South West,40
+sic_section_Accommodation and food services,41
+region_East Midlands,42
+sic_section_Education,43
+negative_equity,44
+region_North East,45
+company_type_Limited liability partnership,46
+region_Northern Ireland,47
+region_Wales,48
+missingindicator_log_total_assets,49
+company_type_Community interest company,50
+missingindicator_slog_equity,51

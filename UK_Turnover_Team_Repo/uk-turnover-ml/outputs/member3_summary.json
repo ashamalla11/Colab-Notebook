@@ -1,0 +1,90 @@
+{
+  "best_model": "Random Forest",
+  "test": [
+    {
+      "Model": "Random Forest",
+      "RMSE": 2.2526,
+      "MAE": 1.6246,
+      "R2": 0.5696,
+      "Within 2x": 0.3147,
+      "Within 10x": 0.779
+    },
+    {
+      "Model": "Ridge Regression",
+      "RMSE": 2.3031,
+      "MAE": 1.6102,
+      "R2": 0.5501,
+      "Within 2x": 0.3326,
+      "Within 10x": 0.8036
+    },
+    {
+      "Model": "Linear Regression",
+      "RMSE": 2.3137,
+      "MAE": 1.6239,
+      "R2": 0.5459,
+      "Within 2x": 0.3259,
+      "Within 10x": 0.8058
+    },
+    {
+      "Model": "Gradient Boosting",
+      "RMSE": 2.3343,
+      "MAE": 1.636,
+      "R2": 0.5378,
+      "Within 2x": 0.3013,
+      "Within 10x": 0.7969
+    },
+    {
+      "Model": "Support Vector Regression",
+      "RMSE": 2.3843,
+      "MAE": 1.5487,
+      "R2": 0.5178,
+      "Within 2x": 0.3616,
+      "Within 10x": 0.808
+    },
+    {
+      "Model": "Mean baseline",
+      "RMSE": 3.4337,
+      "MAE": 2.5961,
+      "R2": -0.0,
+      "Within 2x": 0.2165,
+      "Within 10x": 0.5804
+    }
+  ],
+  "error_by_size": [
+    {
+      "size_class": "Micro-entity",
+      "mean": 0.603,
+      "count": 161,
+      "typical error factor": 4.008
+    },
+    {
+      "size_class": "Small",
+      "mean": 0.625,
+      "count": 103,
+      "typical error factor": 4.217
+    },
+    {
+      "size_class": "Medium",
+      "mean": 0.883,
+      "count": 25,
+      "typical error factor": 7.632
+    },
+    {
+      "size_class": "Large",
+      "mean": 1.178,
+      "count": 62,
+      "typical error factor": 15.053
+    },
+    {
+      "size_class": "Unknown",
+      "mean": 0.614,
+      "count": 97,
+      "typical error factor": 4.111
+    }
+  ],
+  "compact_test_R2": 0.5704,
+  "leakage_cv_R2": {
+    "honest": 0.5772,
+    "leaky": 0.6323
+  }
+}
